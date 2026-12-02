@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">GymRecovery AI</string>
+    <string name="app_tagline">Retention, attendance, payments &amp; recovery</string>
+    <string name="ai_firebase_notice">Sample AI Mode: Live Gemini AI requires Firebase AI Logic. Figures below come from your real local gym database.</string>
+    <string name="payment_ledger_notice">Ledger record only — card processing is not enabled.</string>
+    <string name="reminder_manual_notice">In-app reminder workflow — messages are never sent automatically without an external provider.</string>
+    <string name="error_invalid_email">Please enter a valid email address.</string>
+    <string name="error_short_password">Password must be at least 8 characters.</string>
+    <string name="error_required_field">This field is required.</string>
+</resources>
